@@ -18,11 +18,11 @@
 ## 最新文章
 
 <!-- BLOG_POSTS:START -->
-- [进入陌生行业，先跟踪一笔交易：Michael Porter 的竞争边界与价值分配](https://putl.online/blog/research-22-porter-transaction-boundaries-2026-11-24/) · 2026-11-24
-- [先找失配，再决定边界：Christopher Alexander 的问题分解与模式发现](https://putl.online/blog/research-21-alexander-misfit-driven-patterns-2026-11-24/) · 2026-11-24
-- [同样能读，为什么不能互换：Barbara Liskov 与能力边界的选择](https://putl.online/blog/research-20-liskov-capability-boundaries-2026-11-24/) · 2026-11-24
+- [时间戳较大，不代表看见了此前的变化：Lamport 与因果建模](https://putl.online/blog/research-10-lamport-causal-order-2026-11-24/) · 2026-11-24
+- [规则各自正确，组合却可能卡死：David Harel 的场景式行为建模](https://putl.online/blog/research-11-harel-behavioral-scenarios-2026-11-24/) · 2026-11-24
+- [状态树一定要整棵保存吗：John Ousterhout 与工作负载驱动的存储建模](https://putl.online/blog/research-17-ousterhout-state-storage-2026-11-24/) · 2026-11-24
 - [两个 Ready 为什么不是同一个状态：David Harel 与状态变量的选择](https://putl.online/blog/research-19-harel-state-projection-2026-11-24/) · 2026-11-24
-- [先定义什么才算正确：Leslie Lamport 的规格精化与可执行参考模型](https://putl.online/blog/research-lamport-refinement-reference-2026-11-24/) · 2026-11-24
+- [同样能读，为什么不能互换：Barbara Liskov 与能力边界的选择](https://putl.online/blog/research-20-liskov-capability-boundaries-2026-11-24/) · 2026-11-24
 <!-- BLOG_POSTS:END -->
 
 ## 正在做的项目
