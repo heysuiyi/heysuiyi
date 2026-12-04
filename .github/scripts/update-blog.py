@@ -3,14 +3,18 @@ from email.utils import parsedate_to_datetime
 from pathlib import Path
 import re
 from urllib.parse import quote, urlsplit
-from urllib.request import urlopen
+from urllib.request import Request, urlopen
 from xml.etree import ElementTree
 
 FEED = "https://putl.online/rss.xml"
 START = "<!-- BLOG_POSTS:START -->"
 END = "<!-- BLOG_POSTS:END -->"
 
-with urlopen(FEED, timeout=30) as response:
+request = Request(FEED, headers={
+    "User-Agent": "heysuiyi-profile-rss/1.0 (+https://github.com/heysuiyi/heysuiyi)",
+    "Accept": "application/rss+xml, application/xml;q=0.9",
+})
+with urlopen(request, timeout=30) as response:
     feed = ElementTree.fromstring(response.read())
 
 rows = []
